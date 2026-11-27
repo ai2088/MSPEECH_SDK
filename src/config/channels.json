@@ -1,0 +1,36 @@
+{
+  "default_channel": "mspeech",
+  "version": "1.0.1",
+  "channels": {
+    "mspeech": {
+      "name": "MSpeech",
+      "app_dir_name": ".Assistant5",
+      "usb": {
+        "vendor_id": "0x2480",
+        "product_id": "0x6698"
+      },
+      "ble": {
+        "device_names": [],
+        "protocols": {
+          "new": {
+            "tx_service_uuid": "0000eae0-0000-1000-8000-00805f9b34fb",
+            "tx_characteristic_uuid": "0000eae1-0000-1000-8000-00805f9b34fb",
+            "rx_service_uuid": "0000eae0-0000-1000-8000-00805f9b34fb",
+            "rx_characteristic_uuid": "0000eae2-0000-1000-8000-00805f9b34fb",
+            "discovery_delay_ms": 1000
+          },
+          "legacy": {
+            "tx_service_uuid": "00010203-0405-0607-0809-0a0b0c0d1910",
+            "tx_characteristic_uuid": "00010203-0405-0607-0809-0a0b0c0d2b10",
+            "rx_service_uuid": "00010203-0405-0607-0809-0a0b0c0d1911",
+            "rx_characteristic_uuid": "00010203-0405-0607-0809-0a0b0c0d2b18",
+            "discovery_delay_ms": 1000
+          },
+          "kd101": {
+            "discovery_delay_ms": 10000
+          }
+        }
+      }
+    }
+  }
+}

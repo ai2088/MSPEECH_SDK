@@ -1,0 +1,11 @@
+# Binary artifacts
+sdk/**/*.dylib binary
+sdk/**/*.dll   binary
+sdk/**/*.so    binary
+*.opus         binary
+*.wav          binary
+
+# Text normalization
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.bat text eol=crlf

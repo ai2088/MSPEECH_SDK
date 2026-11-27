@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Demo runtime output
+src/logs/
+tests/logs/
+logs/
+*.log
+*.log.1
+*.wav
+*.xlsx
+
+# OS / editors
+.DS_Store
+.idea/
+.ruff_cache/
+.pytest_cache/
+Thumbs.db

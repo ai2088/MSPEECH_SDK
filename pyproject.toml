@@ -1,0 +1,36 @@
+[project]
+name = "mspeech-sdk"
+version = "1.0.1"
+description = "MSpeech device & cloud SDK: prebuilt native libraries, Python ctypes bindings, and an interactive UIDemo"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "ai2088" }]
+keywords = ["mspeech", "usb", "ble", "asr", "tts", "ocr", "ctypes"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Operating System :: MacOS",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Topic :: Multimedia :: Sound/Audio",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/ai2088/MSPEECH_SDK"
+Repository = "https://github.com/ai2088/MSPEECH_SDK"
+Issues = "https://github.com/ai2088/MSPEECH_SDK/issues"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mspeech_sdk"]
+
+[tool.uv]
+# No third-party Python runtime dependencies: the bindings use the standard
+# library only, and native capabilities come from the prebuilt libraries under
+# sdk/<os>_<arch>/.
